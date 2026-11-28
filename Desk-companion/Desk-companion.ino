@@ -7,7 +7,8 @@
 #include <WebServer.h>
 #include <time.h>
 
-#include <secrets.h>
+const char* WIFI_SSID = "YOUR_WIFI_NAME"; //put your own wifi details (2.4G band)
+const char* WIFI_PASS = "YOUR_WIFI_PASSWORD";
 
 const int BED_HOUR = 23, WAKE_HOUR = 7;
 
