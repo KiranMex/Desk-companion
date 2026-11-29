@@ -8,7 +8,7 @@ you've been sitting too long. A WiFi dashboard shows its mood and sensor reading
 
 ## The build
 
-![Breadboard build](build.jpg)
+![Breadboard build](build.jpeg)
 
 ## Features
 - Animated eyes that blink and look around, with 8 moods: normal, happy, sleepy, surprised, asleep, squint, yawn and sad
