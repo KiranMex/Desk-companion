@@ -53,22 +53,22 @@ Pin summary:
 ## Setup
 1. Install the Arduino IDE.
 2. Add ESP32 support: in Preferences, add `https://espressif.github.io/arduino-esp32/package_esp32_index.json` to the
-3. Additional boards manager URLs, then install "esp32 by Espressif Systems" in Boards Manager.
-4. In Library Manager, install: Adafruit SSD1306, Adafruit GFX Library, DHT sensor library, and Adafruit Unified Sensor.
-5. Open the sketch and replace `YOUR_WIFI_NAME` and `YOUR_WIFI_PASSWORD` near the top with your 2.4 GHz WiFi name and
-6. password.
-7. Select the board "ESP32 Dev Module", pick the port, and upload. On Linux you may need to add your user to the `dialout`
-8. group first.
-9. Open the Serial Monitor at 115200 baud. When WiFi connects, it prints the dashboard address (also shown on the OLED for
-10. 10 seconds). Open it from a device on the same network.
+  Additional boards manager URLs, then install "esp32 by Espressif Systems" in Boards Manager.
+3. In Library Manager, install: Adafruit SSD1306, Adafruit GFX Library, DHT sensor library, and Adafruit Unified Sensor.
+4. Open the sketch and replace `YOUR_WIFI_NAME` and `YOUR_WIFI_PASSWORD` near the top with your 2.4 GHz WiFi name and
+   password.
+5. Select the board "ESP32 Dev Module", pick the port, and upload. On Linux you may need to add your user to the `dialout`
+  group first.
+6. Open the Serial Monitor at 115200 baud. When WiFi connects, it prints the dashboard address (also shown on the OLED for
+   10 seconds). Open it from a device on the same network.
 
 ## How to use it
 - **Pet it:** press the button once, or tap Pet on the dashboard. It turns happy, chirps, and its mood score goes up.
 - **Clock:** press the button twice quickly. A single press while the clock is showing closes it.
 - **Sleep and wake:** it gets sleepy after 20 seconds without motion and falls asleep after 35 seconds. Movement wakes it
-- up. At night (bedtime hours) it stays asleep.
+   up. At night (bedtime hours) it stays asleep.
 - **Stand up reminder:** after 60 minutes of continuous presence the face shows "STAND UP!". Leaving for 5 minutes resets
-- the timer.
+   the timer.
 
 ## Tuning
 The constants at the top of the sketch set the behaviour:
